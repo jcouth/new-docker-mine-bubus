@@ -1,0 +1,13 @@
+name = "Bubus Modpack"
+author = "Coutinho"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "7b4b960d94a78aaaf3b0d671a6ce6b161e0825839f0b1699a2d570880fe90b60"
+
+[versions]
+fabric = "0.17.2"
+minecraft = "1.20.1"

@@ -1,0 +1,13 @@
+name = "Plague's Chat Timestamps"
+filename = "plagues-chat-timestamps-1.0.2+1.20.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ta2tOIjQ/versions/STKaifG5/plagues-chat-timestamps-1.0.2%2B1.20.jar"
+hash-format = "sha512"
+hash = "d585514f53696ec22681fb7724ccd0d6030800f30e0129e2419c8876b35955bad6f2d42a104e8a52adca64f694d14dfcbb2269171d35610ace1044da90667c81"
+
+[update]
+[update.modrinth]
+mod-id = "ta2tOIjQ"
+version = "STKaifG5"
